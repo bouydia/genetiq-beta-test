@@ -3,6 +3,7 @@ import ChevronHollow from "@assets/CtaModal/ChevronHollow.svg?react";
 import Cart from "@assets/CtaModal/Cart.svg?react";
 import styles from "./PlanRow.module.scss";
 import { PlanItem } from "../../helpers/planMockData";
+import { useTranslation } from "react-i18next";
 
 export const PlanRow = ({
 	item,
@@ -11,6 +12,7 @@ export const PlanRow = ({
 	item: PlanItem;
 	setActiveTab: (tab: string) => void;
 }) => {
+	const { t } = useTranslation();
 	const handleClick = () => {
 		if (item.link) {
 			setActiveTab(item.link);
@@ -19,16 +21,16 @@ export const PlanRow = ({
 	return (
 		<div className={styles["PlanRow-row"]} onClick={handleClick}>
 			<div className={styles["PlanRow-icon"]}>
-				<img src={item.icon} alt={`${item.name} icon`} />
+				<img src={item.icon} alt={`${t(item.name)} icon`} />
 			</div>
 			<div className={styles["PlanRow-body"]}>
 				<div className={styles["PlanRow-name"]}>
 					{item.count && (
 						<span className={styles["PlanRow-count"]}>{item.count} </span>
 					)}
-					{item.name}
+					{t(item.name)}
 				</div>
-				<div className={styles["PlanRow-desc"]}>{item.description}</div>
+				<div className={styles["PlanRow-desc"]}>{t(item.description)}</div>
 			</div>
 			<div className={styles["PlanRow-misc"]}>
 				{item.dosage && (

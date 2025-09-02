@@ -1,0 +1,303 @@
+{
+	"dashboard": "Dashboard",
+	"goals": "Goals",
+	"reports": "Reports",
+	"tests": "Tests",
+	"language": "Language",
+	"concerns.key_areas": "Key Areas of Concern",
+	"concerns.show_less": "Show Less",
+	"concerns.show_all": "Show all",
+	"tracker.stay_tuned": "Stay tuned. We are checking your",
+	"tracker.cholesterol": "Cholesterol",
+	"tracker.results_expected": "results expected in",
+	"tracker.days": "days",
+	"ctamodal.new_insights": "New insights",
+	"ctamodal.discover": "Discover new health insights to better understand and enhance your wellness.",
+	"ctamodal.order_dna": "Order DNA Test",
+	"plan.recommended": "Recommended next steps based on your health data:",
+	"plan.activity": "Activity",
+	"plan.why": "Why",
+	"plan.add_to_cart": "Add to Cart",
+	"plan.or": "OR",
+	"plan.checkin_physician": "Check-in with our Physician first",
+	"plan.consult_specialist": "Consult our specialist if you are not sure or concerned about your results.",
+	"plan.schedule_call": "Schedule Call",
+	"concerns": {
+		"atrial_fibrillation": {
+			"title": "Atrial Fibrillation",
+			"factor1": "High cholesterol",
+			"factor2": "Smoking",
+			"factor3": "Hypertension"
+		},
+		"stroke": {
+			"title": "Stroke",
+			"factor1": "Low oral glucose",
+			"factor2": "Family history"
+		},
+		"coronary_artery_disease": {
+			"title": "Coronary Artery Disease",
+			"factor1": "High coronary artery calcium level",
+			"factor2": "High coronary artery calcium level"
+		},
+		"hypertension": {
+			"title": "Hypertension",
+			"factor1": "High blood pressure",
+			"factor2": "Stress",
+			"factor3": "High sodium diet"
+		},
+		"chronic_kidney_disease": {
+			"title": "Chronic Kidney Disease",
+			"factor1": "Elevated creatinine levels",
+			"factor2": "Diabetes",
+			"factor3": "Hypertension"
+		},
+		"obesity": {
+			"title": "Obesity",
+			"factor1": "High BMI",
+			"factor2": "Low physical activity",
+			"factor3": "Unhealthy eating habits"
+		},
+		"status": {
+			"high": "High",
+			"medium": "Medium",
+			"low": "Low"
+		},
+		"level_and_other_factors": "{{count}} other factors",
+		"symptoms": "Symptoms",
+		"how_we_know_this": "How we know this",
+		"show_less": "Show less",
+		"show_more": "Show {{count}} more"
+	},
+	"Atrial Fibrillation": "Atrial Fibrillation",
+	"Stroke": "Stroke",
+	"Coronary Artery Disease": "Coronary Artery Disease",
+	"Hypertension": "Hypertension",
+	"Chronic Kidney Disease": "Chronic Kidney Disease",
+	"Obesity": "Obesity",
+	"High cholesterol": "High cholesterol",
+	"Smoking": "Smoking",
+	"Low oral glucose": "Low oral glucose",
+	"Family history": "Family history",
+	"High coronary artery calcium level": "High coronary artery calcium level",
+	"High blood pressure": "High blood pressure",
+	"Stress": "Stress",
+	"High sodium diet": "High sodium diet",
+	"Elevated creatinine levels": "Elevated creatinine levels",
+	"Diabetes": "Diabetes",
+	"High BMI": "High BMI",
+	"Low physical activity": "Low physical activity",
+	"Unhealthy eating habits": "Unhealthy eating habits",
+	"LDL": "LDL",
+	"VLDL": "VLDL",
+	"HDL": "HDL",
+	"Cholesterol": "Cholesterol",
+	"Cholesterol:HDL": "Cholesterol:HDL",
+	"HbA1C": "HbA1C",
+	"Blood test": "Blood test",
+	"Above optimal": "Above optimal",
+	"Optimal": "Optimal",
+	"Below Optimal": "Below Optimal",
+	"mg/dL": "mg/dL",
+	"Ratio": "Ratio",
+	"LDL stands for low-density lipoprotein, a type of cholesterol in your blood that is sometimes called \"bad\" cholesterol": "LDL stands for low-density lipoprotein, a type of cholesterol in your blood that is sometimes called \"bad\" cholesterol",
+	"VLDL stands for very low-density lipoprotein, a type of fat in your blood that can contribute to plaque buildup in your arteries.": "VLDL stands for very low-density lipoprotein, a type of fat in your blood that can contribute to plaque buildup in your arteries.",
+	"HDL helps remove cholesterol from the bloodstream and is linked to a lower risk of heart disease.": "HDL helps remove cholesterol from the bloodstream and is linked to a lower risk of heart disease.",
+	"Your body needs cholesterol to make hormones, digest food, and more. However, too much cholesterol can be a problem.": "Your body needs cholesterol to make hormones, digest food, and more. However, too much cholesterol can be a problem.",
+	"Calculation that compares your total cholesterol to your high-density lipoprotein (HDL) cholesterol levels": "Calculation that compares your total cholesterol to your high-density lipoprotein (HDL) cholesterol levels",
+	"Average level of blood sugar over the past two to three months": "Average level of blood sugar over the past two to three months",
+	"Symptoms of AFib can vary, and in some cases, individuals may not notice any symptoms at all. You may experience the following symptoms with AFib": "Symptoms of AFib can vary, and in some cases, individuals may not notice any symptoms at all. You may experience the following symptoms with AFib",
+	"Symptoms of an ischemic stroke can be sudden and life-threatening, requiring immediate medical attention. However, some individuals may experience mild symptoms that can be mistaken for other conditions. You may experience the following symptoms with an ischemic stroke:": "Symptoms of an ischemic stroke can be sudden and life-threatening, requiring immediate medical attention. However, some individuals may experience mild symptoms that can be mistaken for other conditions. You may experience the following symptoms with an ischemic stroke:",
+	"Symptoms of CAD can vary, and in some cases, there may be no noticeable signs until the condition is advanced. You may experience the following symptoms with CAD:": "Symptoms of CAD can vary, and in some cases, there may be no noticeable signs until the condition is advanced. You may experience the following symptoms with CAD:",
+	"Symptoms of hypertension are often not noticeable until they reach severe levels, which is why it is known as the -silent killer.- However, you may experience the following symptoms if hypertension becomes severe:": "Symptoms of hypertension are often not noticeable until they reach severe levels, which is why it is known as the -silent killer.- However, you may experience the following symptoms if hypertension becomes severe:",
+	"Symptoms of sudden cardiac arrest are often immediate and life-threatening, requiring urgent medical intervention. However, in some cases, individuals may experience warning signs. You may experience the following symptoms prior to sudden cardiac arrest:": "Symptoms of sudden cardiac arrest are often immediate and life-threatening, requiring urgent medical intervention. However, in some cases, individuals may experience warning signs. You may experience the following symptoms prior to sudden cardiac arrest:",
+	"Palpitations": "Palpitations",
+	"Shortness of breath": "Shortness of breath",
+	"Fatigue or weakness": "Fatigue or weakness",
+	"Chest pain": "Chest pain",
+	"Dizziness or lightheadedness": "Dizziness or lightheadedness",
+	"Sudden numbness or weakness, especially on one side of the body": "Sudden numbness or weakness, especially on one side of the body",
+	"Confusion or trouble speaking": "Confusion or trouble speaking",
+	"Vision problems in one or both eyes": "Vision problems in one or both eyes",
+	"Difficulty walking, dizziness, or loss of balance": "Difficulty walking, dizziness, or loss of balance",
+	"Severe headache with no known cause": "Severe headache with no known cause",
+	"Angina": "Angina",
+	"Fatigue": "Fatigue",
+	"Heart palpitations": "Heart palpitations",
+	"Nausea": "Nausea",
+	"Headaches": "Headaches",
+	"Nosebleeds": "Nosebleeds",
+	"Vision problems": "Vision problems",
+	"Sudden collapse": "Sudden collapse",
+	"No pulse": "No pulse",
+	"No breathing": "No breathing",
+	"Loss of consciousness": "Loss of consciousness",
+	"Sometimes preceded by chest pain, shortness of breath, or dizziness": "Sometimes preceded by chest pain, shortness of breath, or dizziness",
+	"Action Plan": "Action Plan",
+	"Follow-up Care": "Follow-up Care",
+	"Supplements": "Supplements",
+	"Lifestyle": "Lifestyle",
+	"Your Personal Supplements Mix": "Your Personal Supplements Mix",
+	"This combination helps reduce inflammation, regulate blood pressure, and improve heart function, aiding in the prevention of diseases such as hypertension, atrial fibrillation, and coronary artery disease.": "This combination helps reduce inflammation, regulate blood pressure, and improve heart function, aiding in the prevention of diseases such as hypertension, atrial fibrillation, and coronary artery disease.",
+	"Cardiovascular": "Cardiovascular",
+	"Digestive": "Digestive",
+	"My personal formula": "My personal formula",
+	"Vitamins": "Vitamins",
+	"Minerals": "Minerals",
+	"Amino acid": "Amino acid",
+	"Antioxidants": "Antioxidants",
+	"Beetroot powder / titrate supplements": "Beetroot powder / titrate supplements",
+	"Increases nitric oxide levels": "Increases nitric oxide levels",
+	"Take turmeric extract to reduce inflammation (CPR)": "Take turmeric extract to reduce inflammation (CPR)",
+	"Supports vascular health": "Supports vascular health",
+	"Take Omega-3 Fatty Acids": "Take Omega-3 Fatty Acids",
+	"Helps widen blood vessels +8": "Helps widen blood vessels +8",
+	"Add Ashwagandha (Withania somnifera)": "Add Ashwagandha (Withania somnifera)",
+	"Quit smoking & limit alcohol": "Quit smoking & limit alcohol",
+	"Improved lung function +5": "Improved lung function +5",
+	"Train in zone 2 & monitor regularly VO2 max": "Train in zone 2 & monitor regularly VO2 max",
+	"Supports vascular health +4": "Supports vascular health +4",
+	"Adopt a low-glycemic index and heart healthy diets": "Adopt a low-glycemic index and heart healthy diets",
+	"Helps widen blood vessels +6": "Helps widen blood vessels +6",
+	"Manage your stress": "Manage your stress",
+	"Fill your plate with fruits and veggies": "Fill your plate with fruits and veggies",
+	"Lowers your blood pressure +3": "Lowers your blood pressure +3",
+	"Reduce sugar and salt": "Reduce sugar and salt",
+	"Practice flexibility and balance": "Practice flexibility and balance",
+	"Enhances joint health +8": "Enhances joint health +8",
+	"Take Genetic Health Risk Tests": "Take Genetic Health Risk Tests",
+	"Monitoring blood pressure 3 times a week": "Monitoring blood pressure 3 times a week",
+	"Early detection of hypertension": "Early detection of hypertension",
+	"Keep in range your Body Mass Index": "Keep in range your Body Mass Index",
+	"Take a cholesterol laboratory test": "Take a cholesterol laboratory test",
+	"Assessment of insulin resistance +7": "Assessment of insulin resistance +7",
+	"Consider taking your avg. blood sugar (glucose) level": "Consider taking your avg. blood sugar (glucose) level",
+	"Early detection of diabetes or prediabetes +5": "Early detection of diabetes or prediabetes +5",
+	"Monitoring blood pressure 1 time a day": "Monitoring blood pressure 1 time a day",
+	"Detect respiratory or cardiovascular issues +5": "Detect respiratory or cardiovascular issues +5",
+	"plan": {
+		"action_plan": { "title": "Action Plan" },
+		"follow_up_care": {
+			"title": "Follow-up Care",
+			"take_genetic_health_risk_tests": {
+				"name": "Take Genetic Health Risk Tests",
+				"description": "Improved lung function"
+			},
+			"monitoring_blood_pressure_3_times_a_week": {
+				"name": "Monitoring blood pressure 3 times a week",
+				"description": "Early detection of hypertension"
+			},
+			"adopt_a_low_glycemic_index_and_heart_healthy_diets": {
+				"name": "Adopt a low-glycemic index and heart healthy diets",
+				"description": "Helps widen blood vessels +6"
+			},
+			"keep_in_range_your_body_mass_index": {
+				"name": "Keep in range your Body Mass Index",
+				"description": "Lowers your blood pressure +3"
+			},
+			"take_a_cholesterol_laboratory_test": {
+				"name": "Take a cholesterol laboratory test",
+				"description": "Assessment of insulin resistance +7"
+			},
+			"consider_taking_your_avg_blood_sugar_glucose_level": {
+				"name": "Consider taking your avg. blood sugar (glucose) level",
+				"description": "Early detection of diabetes or prediabetes +5"
+			},
+			"monitoring_blood_pressure_1_time_a_day": {
+				"name": "Monitoring blood pressure 1 time a day",
+				"description": "Detect respiratory or cardiovascular issues +5"
+			}
+		},
+		"supplements": {
+			"cta": {
+				"title": "Your Personal Supplements Mix",
+				"description": "This combination helps reduce inflammation, regulate blood pressure, and improve heart function, aiding in the prevention of diseases such as hypertension, atrial fibrillation, and coronary artery disease."
+			},
+			"types": {
+				"cardiovascular": {
+					"name": "Cardiovascular",
+					"supplements": {
+						"vitamins": { "name": "Vitamins" },
+						"minerals": { "name": "Minerals" },
+						"amino_acid": { "name": "Amino acid" },
+						"antixidants": { "name": "Antioxidants" }
+					}
+				},
+				"digestive": {
+					"name": "Digestive",
+					"supplements": {
+						"vitamins": { "name": "Vitamins" },
+						"amino_acid": { "name": "Amino acid" },
+						"minerals": { "name": "Minerals" },
+						"antixidants": { "name": "Antioxidants" }
+					}
+				},
+				"my_personal_formula": {
+					"name": "My personal formula",
+					"supplements": {
+						"vitamins": { "name": "Vitamins" },
+						"minerals": { "name": "Minerals" },
+						"amino_acid": { "name": "Amino acid" },
+						"antixidants": { "name": "Antioxidants" }
+					}
+				}
+			},
+			"data": {
+				"beetroot_powder_titrate_supplements": {
+					"name": "Beetroot powder / titrate supplements",
+					"description": "Increases nitric oxide levels"
+				},
+				"take_turmeric_extract_to_reduce_inflammation_cpr": {
+					"name": "Take turmeric extract to reduce inflammation (CPR)",
+					"description": "Supports vascular health"
+				},
+				"take_omega_3_fatty_acids": {
+					"name": "Take Omega-3 Fatty Acids",
+					"description": "Helps widen blood vessels +8"
+				},
+				"add_ashwagandha_withania_somnifera": {
+					"name": "Add Ashwagandha (Withania somnifera)",
+					"description": "Supports vascular health"
+				}
+			}
+		},
+		"lifestyle": {
+			"quit_smoking_limit_alcohol": {
+				"name": "Quit smoking & limit alcohol",
+				"description": "Improved lung function +5"
+			},
+			"train_in_zone_2_monitor_regularly_vo2_max": {
+				"name": "Train in zone 2 & monitor regularly VO2 max",
+				"description": "Supports vascular health +4"
+			},
+			"adopt_a_low_glycemic_index_and_heart_healthy_diets": {
+				"name": "Adopt a low-glycemic index and heart healthy diets",
+				"description": "Helps widen blood vessels +6"
+			},
+			"manage_your_stress": {
+				"name": "Manage your stress",
+				"description": "Helps widen blood vessels +8"
+			},
+			"fill_your_plate_with_fruits_and_veggies": {
+				"name": "Fill your plate with fruits and veggies",
+				"description": "Lowers your blood pressure +3"
+			},
+			"reduce_sugar_and_salt": {
+				"name": "Reduce sugar and salt",
+				"description": "Improved lung function +5"
+			},
+			"practice_flexibility_and_balance": {
+				"name": "Practice flexibility and balance",
+				"description": "Enhances joint health +8"
+			}
+		}
+	},
+	"manage_data": "Manage data",
+	"age_metrics": {
+		"biological": "Biological age",
+		"chronological": "Chronological age",
+		"years": "yrs",
+		"age_slider": {
+			"you": "You"
+		}
+	}
+}

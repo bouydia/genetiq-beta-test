@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { useTranslation } from "react-i18next";
 import styles from "./Navigation.module.scss";
 
 // Importing SVGs as React Components
@@ -12,6 +13,7 @@ interface NavigationProps {
 }
 
 const Navigation: React.FC<NavigationProps> = ({ onClick }) => {
+	const { t } = useTranslation();
 	const [selected, setSelected] = useState<string>("Dashboard");
 
 	const handleClick = (buttonText: string) => {
@@ -23,10 +25,10 @@ const Navigation: React.FC<NavigationProps> = ({ onClick }) => {
 
 	// Buttons array with correct icons
 	const buttons = [
-		{ text: "Dashboard", icon: <DashboardIcon /> },
-		{ text: "Goals", icon: <GoalsIcon /> },
-		{ text: "Reports", icon: <ReportsIcon /> },
-		{ text: "Tests", icon: <TestIcon /> },
+		{ text: "dashboard", icon: <DashboardIcon /> },
+		{ text: "goals", icon: <GoalsIcon /> },
+		{ text: "reports", icon: <ReportsIcon /> },
+		{ text: "tests", icon: <TestIcon /> },
 	];
 
 	return (
@@ -34,12 +36,11 @@ const Navigation: React.FC<NavigationProps> = ({ onClick }) => {
 			{buttons.map((button) => (
 				<button
 					key={button.text}
-					className={`${selected === button.text ? styles["selected"] : ""}`}
-					onClick={() => handleClick(button.text)}
+					className={`${selected === t(button.text) ? styles["selected"] : ""}`}
+					onClick={() => handleClick(t(button.text))}
 				>
 					<span className={styles.icon}>{button.icon}</span>
-
-					{button.text}
+					{t(button.text)}
 				</button>
 			))}
 		</div>
