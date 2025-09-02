@@ -26,3 +26,4 @@ dist-ssr
 # Variables
 .env.stage 
 .env.prod
+src/public/assets
