@@ -144,5 +144,10 @@
 	"Consider taking your avg. blood sugar (glucose) level": "Considérez la prise de votre niveau moyen de sucre dans le sang (glucose)",
 	"Early detection of diabetes or prediabetes +5": "Détection précoce du diabète ou du prédiabète +5",
 	"Monitoring blood pressure 1 time a day": "Surveillance de la pression artérielle 1 fois par jour",
-	"Detect respiratory or cardiovascular issues +5": "Détecter les problèmes respiratoires ou cardiovasculaires +5"
+	"Detect respiratory or cardiovascular issues +5": "Détecter les problèmes respiratoires ou cardiovasculaires +5",
+	"theme": {
+		"switch": "Changer de thème",
+		"light": "Clair",
+		"dark": "Sombre"
+	}
 }

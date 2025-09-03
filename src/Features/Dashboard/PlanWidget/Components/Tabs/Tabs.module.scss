@@ -3,10 +3,10 @@
 .Tabs-container {
 	display: flex;
 	flex-direction: row;
-	background-color: #e4ebf9;
+	background-color: var(--bg-tertiary);
 
 	&-blue {
-		background-color: #ffffff;
+		background-color: var(--bg-primary);
 
 		.active {
 			svg {
@@ -16,14 +16,14 @@
 			}
 
 			.Tabs-tab {
-				background: rgb(228, 235, 248);
+				background: var(--bg-tertiary);
 			}
 		}
 
 		.Tabs-tab-container {
 			&:last-child {
 				.Tabs-tab::after {
-					background-color: #ffffff;
+					background-color: var(--bg-primary);
 				}
 			}
 		}
@@ -59,7 +59,7 @@
 			top: -1px;
 			right: 0;
 			rotate: (180deg);
-			background-color: #e4ebf9;
+			background-color: var(--bg-tertiary);
 			position: absolute;
 			clip-path: path(
 				"M29.65 31.2362L14.5656 7.92407C11.3686 2.98327 5.88493 0 0 0V40H45.7592C39.2507 40 33.1858 36.7006 29.65 31.2362Z"
@@ -69,12 +69,12 @@
 
 	&:not(.active):hover {
 		.Tabs-tab {
-			background: rgb(223, 229, 248);
+			background: var(--bg-secondary);
 		}
 
 		svg {
 			path {
-				fill: rgb(223, 229, 248);
+				fill: var(--bg-secondary);
 			}
 		}
 	}
@@ -83,12 +83,12 @@
 .active {
 	svg {
 		path {
-			fill: white;
+			fill: var(--bg-primary);
 		}
 	}
 
 	.Tabs-tab {
-		background: #ffffff;
+		background: var(--bg-primary);
 	}
 }
 
@@ -101,10 +101,10 @@
 	font-size: 16px;
 	font-weight: 500;
 	line-height: 24px;
-	color: #0b101a;
+	color: var(--text-primary);
 	position: relative;
 	overflow: hidden;
-	background: #f5f7fc;
+	background: var(--bg-secondary);
 	transition: all 0.2s ease;
 
 	@include mixins.media_1536 {
