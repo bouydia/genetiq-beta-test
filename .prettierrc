@@ -2,7 +2,7 @@
 	"useTabs": true,
 	"bracketSpacing": true,
 	"arrowParens": "always",
-	"endOfLine": "lf",
+	"endOfLine": "auto",
 	"jsxSingleQuote": true,
 	"proseWrap": "always",
 	"quoteProps": "consistent"
