@@ -37,7 +37,7 @@
 	border-radius: 24px;
 	overflow: hidden;
 	position: relative;
-	background: rgba(211, 222, 248, 0.63);
+	background: var(--bg-tertiary);
 }
 
 .AgeSlider-bar-wrapper::before {
@@ -112,7 +112,11 @@
 	position: relative;
 	height: 1px;
 	width: calc(100% - 30px);
-	background: linear-gradient(to right, white 0%, #c2d3f3 48.78%);
+	background: linear-gradient(
+		to right,
+		var(--bg-primary) 0%,
+		var(--bg-tertiary) 48.78%
+	);
 	opacity: 0.6;
 }
 
@@ -160,7 +164,7 @@
 }
 
 .AgeSlider-axis-label {
-	color: #0b101a;
+	color: var(--text-primary);
 	text-align: center;
 	font-size: 14px;
 	font-weight: 400;
