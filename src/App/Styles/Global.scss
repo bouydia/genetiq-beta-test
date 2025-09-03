@@ -2,26 +2,70 @@
 	font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
 	line-height: 1.5;
 	font-weight: 400;
-	// color-scheme: light dark;
-	color: rgba(0, 0, 0, 0.87);
-	background-color: #ffffff;
 	font-synthesis: none;
 	text-rendering: optimizeLegibility;
 	-webkit-font-smoothing: antialiased;
 	-moz-osx-font-smoothing: grayscale;
+
+	/* Light theme (default) */
+	--bg-primary: #ffffff;
+	--bg-secondary: #f8f9fa;
+	--bg-tertiary: #e4ebf9;
+	--text-primary: rgba(0, 0, 0, 0.87);
+	--text-secondary: #6c757d;
+	--text-muted: #adb5bd;
+	--border-color: #dee2e6;
+	--border-light: #e9ecef;
+	--shadow-light: rgba(0, 0, 0, 0.1);
+	--shadow-medium: rgba(0, 0, 0, 0.15);
+	--accent-primary: #3b8df5;
+	--accent-secondary: #646cff;
+	--accent-hover: #535bf2;
+	--success: #28a745;
+	--warning: #ffc107;
+	--danger: #dc3545;
+	--info: #17a2b8;
+}
+
+[data-theme="dark"] {
+	/* Dark theme */
+	--bg-primary: #1a1a1a;
+	--bg-secondary: #2d2d2d;
+	--bg-tertiary: #3a3a3a;
+	--text-primary: rgba(255, 255, 255, 0.87);
+	--text-secondary: #adb5bd;
+	--text-muted: #6c757d;
+	--border-color: #495057;
+	--border-light: #343a40;
+	--shadow-light: rgba(0, 0, 0, 0.3);
+	--shadow-medium: rgba(0, 0, 0, 0.4);
+	--accent-primary: #4dabf7;
+	--accent-secondary: #748ffc;
+	--accent-hover: #5c7cfa;
+	--success: #51cf66;
+	--warning: #ffd43b;
+	--danger: #ff6b6b;
+	--info: #74c0fc;
+}
+
+:root {
+	color: var(--text-primary);
+	background-color: var(--bg-primary);
 }
 
 a {
 	font-weight: 500;
-	color: #646cff;
+	color: var(--accent-secondary);
 	text-decoration: inherit;
 }
 a:hover {
-	color: #535bf2;
+	color: var(--accent-hover);
 }
 
 input {
-	background-color: #ffffff;
+	background-color: var(--bg-primary);
+	color: var(--text-primary);
+	border: 1px solid var(--border-color);
 }
 
 body {
@@ -49,12 +93,14 @@ button {
 	font-size: 1em;
 	font-weight: 500;
 	font-family: "Inter";
-	background-color: #1a1a1a;
+	background-color: var(--bg-secondary);
+	color: var(--text-primary);
 	cursor: pointer;
-	transition: border-color 0.25s;
+	transition: all 0.25s ease;
 }
 button:hover {
-	border-color: #646cff;
+	border-color: var(--accent-secondary);
+	background-color: var(--bg-tertiary);
 }
 
 // @media (prefers-color-scheme: light) {

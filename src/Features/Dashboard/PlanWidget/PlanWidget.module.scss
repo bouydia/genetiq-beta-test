@@ -6,7 +6,7 @@
 
 	&-blue {
 		.PlanWidget-content {
-			background: rgb(228, 235, 248);
+			background: var(--bg-tertiary);
 		}
 
 		.Tabs-container {
@@ -31,6 +31,6 @@
 	background: linear-gradient(
 		293.02deg,
 		rgba(255, 255, 255, 0.7) 0.1%,
-		#ffffff 100%
+		var(--bg-primary) 100%
 	);
 }

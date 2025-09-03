@@ -4,8 +4,10 @@ import styles from "./CtaBlock.module.scss";
 import { Supplements } from "../../helpers/planMockData";
 import React, { useState } from "react";
 import person from "@assets/PlanWidget/person.png";
+import { useTranslation } from "react-i18next";
 
 export const CtaBlock = ({ cta }: { cta: Supplements }) => {
+	const { t } = useTranslation();
 	const [activeType, setActiveType] = useState(cta.types[0].name);
 
 	const activeSupplements = cta.types.find((el) => el.name === activeType);
@@ -21,14 +23,14 @@ export const CtaBlock = ({ cta }: { cta: Supplements }) => {
 					</div>
 					<div className={styles["CtaBlock-more"]}>View more</div>
 				</div>
-				<div className={styles["CtaBlock-title"]}>{cta.title}</div>
+				<div className={styles["CtaBlock-title"]}>{t(cta.title)}</div>
 				<ul className={styles["CtaBlock-list"]}>
 					{cta.types.map((el) => (
 						<li
 							className={`${styles["CtaBlock-list-item"]} ${el.name === activeType && styles["CtaBlock-list-item-active"]}`}
 							onClick={() => setActiveType(el.name)}
 						>
-							{el.name}
+							{t(el.name)}
 						</li>
 					))}
 				</ul>
@@ -40,7 +42,7 @@ export const CtaBlock = ({ cta }: { cta: Supplements }) => {
 							What is this for?
 						</div>
 						<div className={styles["CtaBlock-description"]}>
-							{cta.description}
+							{t(cta.description)}
 						</div>
 					</div>
 					<div className={styles["CtaBlock-box"]}>
@@ -59,7 +61,7 @@ export const CtaBlock = ({ cta }: { cta: Supplements }) => {
 												{`${supplement.amount} `}
 											</span>
 											<span className={styles["CtaBlock-name"]}>
-												{supplement.supplement}
+												{t(supplement.supplement)}
 											</span>
 											{index < activeSupplements.supplements.length - 1 && (
 												<span className={styles["CtaBlock-coma"]}>{", "}</span>

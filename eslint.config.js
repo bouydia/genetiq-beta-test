@@ -1,23 +1,23 @@
-import typescriptParser from "@typescript-eslint/parser";
-import typescriptPlugin from "@typescript-eslint/eslint-plugin";
-import prettier from "eslint-config-prettier";
-import prettierPlugin from "eslint-plugin-prettier";
+const typescriptParser = require("@typescript-eslint/parser");
+const typescriptPlugin = require("@typescript-eslint/eslint-plugin");
+const prettierConfig = require("eslint-config-prettier");
+const prettierPlugin = require("eslint-plugin-prettier");
 
-export default [
+module.exports = [
 	{
-		files: ["**/*.{ts,tsx}"], // Include TypeScript files
+		files: ["**/*.{ts,tsx}"],
 		languageOptions: {
-			parser: typescriptParser, // Use TypeScript parser
+			parser: typescriptParser,
 			ecmaVersion: "latest",
 			sourceType: "module",
 		},
 		plugins: {
-			"@typescript-eslint": typescriptPlugin, // Enable TypeScript plugin
+			"@typescript-eslint": typescriptPlugin,
 			"prettier": prettierPlugin,
 		},
 		rules: {
-			...typescriptPlugin.configs.recommended.rules, // Use TypeScript recommended rules
-			"prettier/prettier": "error", // Show Prettier issues as ESLint errors
+			...typescriptPlugin.configs.recommended.rules,
+			"prettier/prettier": "error",
 		},
 	},
 ];

@@ -4,6 +4,7 @@ import Question from "@assets/ConcernsWidget/Question.svg?react";
 import { useNavigate } from "react-router-dom";
 import { useDispatch } from "react-redux";
 import { setCategory } from "@/App/Redux/categorySlice";
+import { useTranslation } from "react-i18next";
 
 interface ConcernsCardProps {
 	concern: Concern;
@@ -14,6 +15,7 @@ export const ConcernsCard: React.FC<ConcernsCardProps> = ({
 	concern,
 	backgroundColor,
 }) => {
+	const { t } = useTranslation();
 	const navigate = useNavigate();
 	const dispatch = useDispatch();
 
@@ -29,11 +31,11 @@ export const ConcernsCard: React.FC<ConcernsCardProps> = ({
 			className={`${styles["ConcernsCard-card"]} ${
 				concern.link && styles["ConcernsCard-card-link"]
 			} ${backgroundColor === "blue" && styles["ConcernsCard-card-blue"]}`}
-			onClick={() => handleClick(concern.title)}
+			onClick={() => handleClick(t(concern.title))}
 		>
 			<div className={styles["ConcernsCard-head"]}>
 				<div className={styles["ConcernsCard-icon-container"]}>
-					<img src={concern.icon} alt={`${concern.title} icon`} />
+					<img src={concern.icon} alt={`${t(concern.title)} icon`} />
 				</div>
 				<div
 					className={`${styles["ConcernsCard-status"]} ${
@@ -46,12 +48,14 @@ export const ConcernsCard: React.FC<ConcernsCardProps> = ({
 				>
 					<div className={styles["ConcernsCard-status-exclamation"]}>!</div>
 					<div className={styles["ConcernsCard-status-text"]}>
-						{concern.status}
+						{t(`concerns.status.${concern.status.toLowerCase()}`)}
 					</div>
 				</div>
 			</div>
 			<div className={styles["ConcernsCard-body"]}>
-				<div className={styles["ConcernsCard-body-title"]}>{concern.title}</div>
+				<div className={styles["ConcernsCard-body-title"]}>
+					{t(concern.title)}
+				</div>
 				<div className={styles["ConcernsCard-body-description"]}>
 					<>
 						<span
@@ -63,10 +67,15 @@ export const ConcernsCard: React.FC<ConcernsCardProps> = ({
 										: styles["ConcernsCard-highlight-green"]
 							}`}
 						>
-							{concern.factors[0]}
+							{t(concern.factors[0])}
 						</span>
 						{concern.factors.length > 1 && (
-							<span> level and other {concern.factors.length - 1} factors</span>
+							<span>
+								{" "}
+								{t("concerns.level_and_other_factors", {
+									count: concern.factors.length - 1,
+								})}
+							</span>
 						)}
 					</>
 				</div>
